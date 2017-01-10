@@ -1,16 +1,17 @@
-1. Union Find: given a graph with N objects which some connections between them, return if two objects are connected.
+## Union Find: 
+given a graph with N objects which some connections between them, return if two objects are connected.
 
-applications of union find:
+### applications of union find:
 1. pixels in digital photo,
 2. computer in network
 3. friends in social network
 
-assume "is connected to" means:
+###assume "is connected to" means:
 1. reflexive
 2. symmetric
 3. transitive
 
-connected components, indicates objects in them are connected.
+###connected components, indicates objects in them are connected.
 {0} {1 4 5} {2 3 6 7}
 
 Two functions:
@@ -49,7 +50,7 @@ public static void main(String[] args){
 }
 ```
 
-Quick Find(eager approach) 
+##Quick Find(eager approach) 
 Data structure: 
 interger array id[] of size N
 Interpretation: p and q are connected iff they have the same id.
