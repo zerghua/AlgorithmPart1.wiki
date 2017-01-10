@@ -44,7 +44,7 @@ public static void main(String[] args){
         int q = StdIn.readInt();
         if(!uf.connected(p,q)){
             uf.union(p,q);
-        StdOut.println(p + " " + q);
+            StdOut.println(p + " " + q);
         }
     }
 }
