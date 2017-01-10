@@ -1,4 +1,4 @@
-1. Union Find: given a graph with N objects which some connections between them, return if two objects are connected.
+Union Find: given a graph with N objects which some connections between them, return if two objects are connected.
 
 applications of union find:
 1. pixels in digital photo,
