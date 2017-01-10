@@ -55,8 +55,10 @@ Data structure:
 interger array id[] of size N
 Interpretation: p and q are connected iff they have the same id.
 
+```
 0 1 2 3 4 5 6 7 8 9
 0 1 1 8 8 0 0 1 8 8
+```
 
 find: check if p and q have the same id.  o(1)
 
