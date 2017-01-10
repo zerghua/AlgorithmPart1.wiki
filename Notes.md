@@ -14,9 +14,9 @@ given a graph with N objects which some connections between them, return if two 
 ###connected components, indicates objects in them are connected.
 {0} {1 4 5} {2 3 6 7}
 
-Two functions:
-1. Find query, check if two objects are in the same components.
-2. Union command, replace components containing two objects with their union. 
+Two functions:  
+1. Find query, check if two objects are in the same components.   
+2. Union command, replace components containing two objects with their union.  
 
 say if union (2,5), 
 {0} {1 4 5} {2 3 6 7} becomes {0} {1 2 3 4 5 6 7}
