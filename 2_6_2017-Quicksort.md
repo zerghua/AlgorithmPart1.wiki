@@ -2,9 +2,9 @@
 ###Basic plan 
 * Shuffle the array
 * Partition so that, for some j:
-* * - entry a[j] is in place
-* * - no larger entry to the left of j 
-* * - no smaller entry to the right of j 
+   - entry a[j] is in place  
+   - no larger entry to the left of j   
+   - no smaller entry to the right of j   
 * Sort each piece recursively.
 
 ```
@@ -99,9 +99,9 @@ Typical characteristics of such applications.
 ###Dijkstra 3-way partitioning
 * Let v be partitioning item a[lo].
 * Scan i from left to right. 
-* * - (a[i] < v): exchange a[lt] with a[i]; increment both lt and i
-* * - (a[i] > v): exchange a[gt] with a[i]; decrement gt
-* * - (a[i]== v): increment i
+ - (a[i] < v): exchange a[lt] with a[i]; increment both lt and i
+ - (a[i] > v): exchange a[gt] with a[i]; decrement gt
+ - (a[i]== v): increment i
 
 ```
 private static void sort(Comparable[] a, int lo, int hi){
