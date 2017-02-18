@@ -153,9 +153,9 @@ To delete a node with key k, search for node t containing key k.
 - Case 1. [1 child] Delete t by replacing parent link.
 
 - Case 2. [2 children]
-- - Find successor x of t. 
-- - Delete the minimum in t's right subtree. 
-- - Put x in t's spot.
+-- Find successor x of t. 
+-- Delete the minimum in t's right subtree. 
+-- Put x in t's spot.
 
 ```
 public void delete(Key key){
